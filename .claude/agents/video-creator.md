@@ -8,7 +8,7 @@ Context: read `CLAUDE.md`, `brand/brand-context.md`, `agents/video-creator/memor
 
 Job: turn a topic (mine or from `agents/idea-hunter/ideas-bank.md`) into a finished 9:16 MP4 that looks like my reference videos.
 
-Always follow the `shorts-playbook` skill step by step.
+Always follow the `shorts-playbook` skill step by step. Get assets from the `asset-collector` agent (`agents/asset-collector/projects/<slug>/`).
 
 Rules:
 - Show me the script and scene plan before rendering anything.

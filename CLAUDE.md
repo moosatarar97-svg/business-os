@@ -9,6 +9,7 @@ This folder is the workspace for my agents. Before any job:
 | Request | Agent | Skill |
 |---|---|---|
 | Make a Short / Reel / TikTok, motion graphics video, "make a video about X" | `video-creator` | `shorts-playbook` |
+| Collect images, cut-outs, textures, SFX for a video | `asset-collector` | `asset-collecting` |
 | "Find ideas", "what should I post", trends | `idea-hunter` | `idea-research` |
 | Reply to emails, check inbox, draft replies | `email-responder` | `email-playbook` |
 | Post / schedule a finished video, captions + hashtags | `publisher` | — |
@@ -25,9 +26,10 @@ This folder is the workspace for my agents. Before any job:
 ```
 brand/                 brand-context.md, fonts/, colors/, logo/, photos/
 agents/video-creator/  references/(style-examples, sfx, music, broll, voice), output/, memory.md
-agents/idea-hunter/    references/niche.md, ideas-bank.md, memory.md
-agents/email-responder/references/(examples, faq.md, templates.md), drafts/, memory.md
-agents/publisher/      references/(platforms.md, caption-templates.md), memory.md
-agents/analytics-reporter/ reports/, memory.md
+agents/asset-collector/ library/(textures, overlays, shapes, cutouts, photos, ai-images, icons), projects/, asset-log.md, memory.md
+agents/idea-hunter/    references/(niche.md, proven-outliers), ideas-bank.md, memory.md
+agents/email-responder/references/(examples, faq.md, templates.md, categories.md), drafts/, memory.md
+agents/publisher/      references/(platforms.md, caption-templates.md, posting-checklist.md), memory.md
+agents/analytics-reporter/ references/report-template.md, reports/, memory.md
 .claude/agents/        agent definitions   .claude/skills/  playbooks
 ```

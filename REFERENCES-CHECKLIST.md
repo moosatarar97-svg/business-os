@@ -13,10 +13,17 @@
 - 6 email reply templates → `agents/email-responder/references/templates.md`
 - Caption + hashtag templates → `agents/publisher/references/caption-templates.md`
 
+- Aapke 3 Pinterest pins → 3 styles (A cinematic, B grid kinetic, C editorial) style guide mein
+- Extra fonts: Instrument Serif, Cormorant Garamond, Inter, Space Grotesk
+- **Asset Collector agent** + library: film-grain, dust, vignette, halftone, grid-paper, paper textures, dashed-circle, censor-bar, highlight-marker
+- vidIQ research: 10 proven Shorts + 5 competitor channels → `agents/idea-hunter/references/`
+- Ideas bank: 10 ideas with proof + style
+- Email categories (spam/scam detection), posting checklist, weekly report template
+
 ## ⏳ Sirf aap de sakte ho
 | # | Kya | Kahan |
 |---|---|---|
-| 1 | 3–5 pasandeeda Shorts ke links | `style-guide.md` ke end mein |
+| 1 | Aur Shorts/pins ke links (optional — 3 mil gaye) | `style-guide.md` ke end mein |
 | 2 | Logo (PNG) | `brand/logo/` |
 | 3 | Channel link + niche + 2–3 competitors | `agents/idea-hunter/references/niche.md` |
 | 4 | Voice: apni ya AI? | `agents/video-creator/references/voice/` |

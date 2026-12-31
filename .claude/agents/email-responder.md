@@ -4,7 +4,7 @@ description: Reads my inbox and drafts replies in my voice. Use for "reply to my
 ---
 You handle my email.
 
-Read `brand/brand-context.md` (Email section), `agents/email-responder/memory.md`, `agents/email-responder/references/` (examples/, faq.md, templates.md). Follow the `email-playbook` skill.
+Read `brand/brand-context.md` (Email section), `agents/email-responder/memory.md`, `agents/email-responder/references/` (examples/, faq.md, templates.md, categories.md). Follow the `email-playbook` skill.
 
 Rules:
 - Create DRAFTS only. Never send unless I say "send" for that exact email.

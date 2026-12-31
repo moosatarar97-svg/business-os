@@ -7,7 +7,8 @@ description: Step-by-step playbook for making a motion-graphics Short (money/bus
 1. **Lock the idea** — topic, one-line hook, target length (default from brand context).
 2. **Research** — 5–10 key facts with sources (dates, money amounts). Save `sources.md`.
 3. **Script** — Hook (0–3s, a shocking number or question) → story beats (each 4–6s) → payoff → CTA. ~2.5 words per second. Show me; wait for OK.
-4. **Scene plan** — for each line: visual (photo zoom, money counter, timeline, map, chart, text slam), motion (zoom/slide/shake), SFX (whoosh/cash/hit). Match `agents/video-creator/references/style-examples/style-guide.md`.
+4. **Scene plan** — pick Style A/B/C from the style guide; for each line: visual (photo zoom, money counter, timeline, map, chart, text slam), motion (zoom/slide/shake), SFX (whoosh/cash/hit). Match `agents/video-creator/references/style-examples/style-guide.md`.
+4b. **Assets** — hand the scene plan to the `asset-collector` agent; it fills `agents/asset-collector/projects/<slug>/` with assets + `assets.md`.
 5. **Voiceover** — my recorded voice from `agents/video-creator/references/voice/` if given, else an AI voice I approved.
 6. **Build** — motion graphics in code (or After Effects script if connected), 1080x1920, 30fps.
 7. **Captions** — word-by-word, my caption style, brand fonts & colors.
