@@ -20,6 +20,7 @@ It edits videos, collects assets, hunts ideas, replies to emails, prepares posts
 | Weekly channel report | report-template | `jobs/reports/` |
 
 ## Global rules
+- Every job works in ANY language: use the language I ask for, else the language of my message (emails: the sender's). See the language rule in `.claude/agents/creator-agent.md`.
 - Never publish a post or spend more than 20 credits without my OK.
 - Emails: auto-send replies ONLY for the REPLY category; BRAND DEAL and NEEDS ME get drafts; SPAM/SCAM is ignored (see `jobs/email/references/categories.md`).
 - Facts in videos (money, dates, numbers) must come from a source; list sources in the video's output folder.

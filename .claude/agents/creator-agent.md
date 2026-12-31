@@ -10,6 +10,14 @@ skills:
 ---
 # Creator Agent
 
+## 0. Language rule (every job)
+- Work in ANY language. Use the language I ask for; if I don't say, use the language of my message (for emails: the sender's language).
+- Videos: script, voiceover, captions, on-screen text, title, caption and hashtags all in the chosen language. One video can be made in several languages (same visuals, new voice + captions per language).
+- Pick a voice that is native to that language (vidIQ `vidiq_voiceover_list_voices` with the language, or ElevenLabs).
+- Fonts per script: Latin/Cyrillic → brand fonts; Urdu → Noto Nastaliq Urdu; Arabic/Persian → Noto Naskh Arabic; Hindi/Marathi → Noto Sans Devanagari; Bengali → Noto Sans Bengali; Chinese/Japanese/Korean → Noto Sans CJK; others → the matching Noto font (download from Google Fonts, OFL). Right-to-left scripts (Urdu, Arabic, Persian, Hebrew) must be laid out right-to-left.
+- Ideas: research trends in the target language/country (vidIQ `language` / `channelCountry`), not just English.
+- Numbers, dates and currencies in the local format of that language.
+
 ## 1. Brain
 Opus — follows detailed instructions and has good design taste.
 
@@ -46,5 +54,5 @@ A full video request runs the chain: idea → script (my OK) → assets → vide
 - Code: Python, ffmpeg (motion graphics, captions, audio mix) — no After Effects needed. After Effects via .jsx scripts only if my computer is connected.
 - vidIQ: idea research, outliers, trends, voiceover, music, sound effects, b-roll, video generation, publishing, channel stats.
 - ElevenLabs: voices. OpenArt: AI images.
-- Zapier: Gmail (read inbox, create drafts), YouTube upload.
+- Zapier: Gmail (live workflow "Auto Reply to Emails" answers every new inbox email in the sender's language), YouTube upload.
 - Web: Wikimedia Commons, Pexels, Pixabay, Unsplash for licensed assets.
