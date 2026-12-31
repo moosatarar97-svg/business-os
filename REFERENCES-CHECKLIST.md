@@ -1,35 +1,30 @@
-# Mujhe kya references chahiye (yeh files is folder mein daal do)
+# References checklist — kya ready hai, kya aapse chahiye
 
-## 1. Video editing (Shorts + motion graphics) — sabse zaroori
-| Folder | Kya dena hai |
-|---|---|
-| `references/video-style-examples/` | 3–5 Shorts jinka style aapko pasand hai (links ya MP4). Jaise money/biography Shorts wale channels. Batana ke inme kya pasand hai (captions, zooms, money counter, music). |
-| `references/logo/` | Aapka logo (PNG, transparent background) |
-| `references/fonts/` | Jo fonts use karte ho (ya sirf naam likh do) |
-| `references/colors/` | Brand colors (hex code ya screenshot) |
-| `references/music/` | 2–3 music tracks jo aapke paas use karne ka haq hai (ya mood batao, main bana dunga) |
-| `references/sfx/` | Whoosh, cash, hit sounds (optional, main dhoondh ya bana sakta hoon) |
-| `references/photos/` | Aapki apni photo (agar face/cover pe chahiye) |
-| Voice | Apni voice record karoge ya AI voice? Agar apni, to ek 30 sec ka sample. |
+> ⚠️ Repo PUBLIC hai. Private emails, rates, phone number yahan mat daalo — ya pehle repo private karo (GitHub → Settings → Change visibility).
 
-## 2. Ideas dhoondhna
-- Aapka YouTube/TikTok/IG channel link
-- Niche (jaise: billionaires ki money stories, business, tech)
-- 2–3 competitor channels jo aapko pasand hain
+## ✅ Maine bana diya / daal diya
+- Fonts (free, OFL): Anton, Bebas Neue, Montserrat, Noto Nastaliq Urdu → `brand/fonts/`
+- Starter color palette → `brand/colors/starter-palette.png`
+- Caption style sample (1080x1920) → `agents/video-creator/references/style-examples/caption-style-sample.png`
+- Shorts style guide (structure, motion graphics, captions) → `.../style-examples/style-guide.md`
+- 6 sound effects (whoosh, hit-boom, cash-ding, riser, pop, tick) → `agents/video-creator/references/sfx/`
+- Free b-roll sources list → `agents/video-creator/references/broll/free-sources.md`
+- Starter topic list → `agents/idea-hunter/references/niche.md`
+- 6 email reply templates → `agents/email-responder/references/templates.md`
+- Caption + hashtag templates → `agents/publisher/references/caption-templates.md`
 
-## 3. Email replies
-| Folder | Kya dena hai |
-|---|---|
-| `references/email-examples/` | 5–10 purani emails jo aapne khud likhi (copy-paste text) — taake tone same ho |
-| `references/email-faq/` | Common sawal + aapke jawab, rates/prices, brand deal rules, kya kabhi nahi maanna |
-| Signature | Email ke end mein kya likhte ho |
-| Connect | Gmail/Outlook ko Zapier se connect karna (main link de dunga) |
+## ⏳ Sirf aap de sakte ho
+| # | Kya | Kahan |
+|---|---|---|
+| 1 | 3–5 pasandeeda Shorts ke links | `style-guide.md` ke end mein |
+| 2 | Logo (PNG) | `brand/logo/` |
+| 3 | Channel link + niche + 2–3 competitors | `agents/idea-hunter/references/niche.md` |
+| 4 | Voice: apni ya AI? | `agents/video-creator/references/voice/` |
+| 5 | Music mood ya tracks | `agents/video-creator/references/music/` |
+| 6 | 5–10 purani emails (text) + FAQ + signature | `agents/email-responder/references/` |
+| 7 | Kaun se platforms pe post | `agents/publisher/references/platforms.md` |
+| 8 | Brand context (ya channel link do, main bhar dunga) | `brand/brand-context.md` |
+| 9 | Connect: Gmail (Zapier), YouTube (vidIQ) | pehli baar chalane pe link milega |
 
-## 4. Baaki agents
-- **Publisher:** kaun se platforms pe post karna hai (YouTube Shorts, TikTok, IG)
-- **Analytics report:** YouTube channel vidIQ se connect
-
-## After Effects ke baare mein (sach)
-- Yeh session cloud mein chal raha hai — yahan After Effects install nahi ho sakta.
-- **Option A (recommended):** Main code se motion graphics banata hoon (Python/ffmpeg) — After Effects ki zaroorat nahi, free.
-- **Option B:** Aapka computer connect ho (Claude desktop app → Remote Control) to main After Effects ke liye scripts (.jsx) likh sakta hoon jo AE mein automatically animation banayein.
+## After Effects
+Cloud session mein AE nahi chal sakta. Default: code se motion graphics (free). AE chahiye to computer connect karo (Claude desktop app → Remote Control), main .jsx scripts likhunga.
