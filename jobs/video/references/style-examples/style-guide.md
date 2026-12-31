@@ -70,4 +70,4 @@ Pin: https://www.pinterest.com/pin/692639617736336619/ (finance / broker topic)
 1.
 
 ## Textures & shapes
-Use `agents/asset-collector/library/` (film-grain, dust-scratches, vignette, halftone-screen, grid-paper, paper, dashed-circle, censor-bar, highlight-marker).
+Use `jobs/assets/library/` (film-grain, dust-scratches, vignette, halftone-screen, grid-paper, paper, dashed-circle, censor-bar, highlight-marker).

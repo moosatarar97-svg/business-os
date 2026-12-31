@@ -6,5 +6,5 @@ description: How to find proven video ideas for my niche. Use for any idea or tr
 2. Check trending + outlier videos in the niche (vidIQ outliers, trending, TikTok/IG outliers).
 3. Keep only ideas with proof: a similar Short/video that did far better than its channel's normal.
 4. For each: hook, title, proof link + views, why it fits my channel, difficulty (easy/medium/hard).
-5. Remove anything already in `agents/idea-hunter/ideas-bank.md`.
+5. Remove anything already in `jobs/ideas/ideas-bank.md`.
 6. Give me 10, best first. Add my picks to the bank as APPROVED.

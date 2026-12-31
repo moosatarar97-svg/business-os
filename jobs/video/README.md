@@ -1,6 +1,6 @@
-# Video Creator agent
+# Job: Video (creator-agent)
 Banata hai: 9:16 Shorts / Reels / TikToks, motion graphics ke saath (money/biography stories).
-Playbook: `.claude/skills/shorts-playbook/SKILL.md` · Memory: `memory.md`
+Playbook: `.claude/skills/shorts-playbook/SKILL.md` · Memory: `memory.md` (root)
 
 | Folder | Kya hai | Status |
 |---|---|---|

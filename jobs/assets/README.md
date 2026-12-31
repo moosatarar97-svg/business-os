@@ -1,6 +1,6 @@
-# Asset Collector agent
+# Job: Assets (creator-agent)
 Karta hai: har video ke liye saare assets jama karta hai — photos, cut-outs (background hata ke), AI images, textures, icons, SFX, music — aur har cheez ka source + licence likhta hai.
-Playbook: `.claude/skills/asset-collecting/SKILL.md` · Memory: `memory.md`
+Playbook: `.claude/skills/asset-collecting/SKILL.md` · Memory: `memory.md` (root)
 
 | Folder | Kya hai | Status |
 |---|---|---|
@@ -12,4 +12,4 @@ Playbook: `.claude/skills/asset-collecting/SKILL.md` · Memory: `memory.md`
 | `projects/<video-slug>/` | ek video ke saare assets + `assets.md` (source & licence list) | — |
 | `asset-log.md` | har asset ka record | ✅ |
 
-Kaam ka flow: video-creator scene plan deta hai → asset-collector `projects/<slug>/` bharta hai → video-creator video banata hai.
+Kaam ka flow: script + scene plan → assets `projects/<slug>/` mein → video ban-ti hai.

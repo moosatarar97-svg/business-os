@@ -6,5 +6,5 @@
 - [ ] Credits for CC images in description (from `assets.md`)
 - [ ] "Altered or synthetic content" box ticked on YouTube if AI images look realistic
 - [ ] Pinned comment with a question to start comments
-- [ ] Post at the best time (ask analytics-reporter / vidIQ)
+- [ ] Post at the best time (from weekly report / vidIQ)
 - [ ] I approved the exact text before posting
