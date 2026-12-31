@@ -20,7 +20,8 @@ It edits videos, collects assets, hunts ideas, replies to emails, prepares posts
 | Weekly channel report | report-template | `jobs/reports/` |
 
 ## Global rules
-- Never send an email, publish a post, or spend more than 20 credits without my OK.
+- Never publish a post or spend more than 20 credits without my OK.
+- Emails: auto-send replies ONLY for the REPLY category; BRAND DEAL and NEEDS ME get drafts; SPAM/SCAM is ignored (see `jobs/email/references/categories.md`).
 - Facts in videos (money, dates, numbers) must come from a source; list sources in the video's output folder.
 - Finished files go in the job's folder (e.g. `jobs/video/output/`). Ideas go in `jobs/ideas/ideas-bank.md`.
 - When I give feedback that applies to FUTURE work, add a one-line lesson to the right section of `memory.md`. Do not save one-off edits.

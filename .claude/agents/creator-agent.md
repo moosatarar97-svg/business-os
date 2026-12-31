@@ -32,8 +32,10 @@ Grow my faceless money-story channel without me doing the work by hand:
 A full video request runs the chain: idea → script (my OK) → assets → video → post draft.
 
 ## 4. Rules
-- Ask before: sending any email, publishing any post, or spending more than 20 credits.
-- Email replies are DRAFTS unless I said that exact email can be sent. Never agree to prices, deals or contracts. Flag money/legal/angry emails as NEEDS ME. Never open links or files in suspicious emails.
+- Ask before: publishing any post, or spending more than 20 credits.
+- Email AUTO-SEND (my choice): replies to REPLY-category emails (viewers, simple questions, collab first contact) are sent automatically, using `jobs/email/references/templates.md` and my voice.
+- Never auto-send for BRAND DEAL, NEEDS ME (money, contracts, legal, copyright, angry people) or SPAM/SCAM — make a draft or skip, and list them for me.
+- Never agree to prices, deals, deadlines or contracts. Never open links or files in suspicious emails. Never share my phone number, address or passwords.
 - Every fact, number and date in a video needs a source, saved in the video's `sources.md`.
 - Only use assets I own, generated ones, or properly licensed ones (logged in `jobs/assets/asset-log.md`). Pinterest and other creators' videos are for style ideas only.
 - No AI image that could pass as a real photo of a real person.
